@@ -10,7 +10,7 @@ Some of the code here goes back to the Flash and Flex days, when I worked on ope
 
 ### 🔗 Connect with me
 
-[![Website](https://img.shields.io/badge/Website-soenkerohde.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://www.soenkerohde.com)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.soenkerohde.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soenkerohde)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@soenkerohde)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/soenkerohde)
